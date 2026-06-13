@@ -1,0 +1,10 @@
+const controller = require('./controller');
+const express = require('express');
+const router = express.Router();    
+router.post('/insert', controller.insert);
+router.put('/update', controller.update);
+router.get('/getAll', controller.getAll);
+router.delete('/delOne', controller.delOne);
+router.delete('/delAll', controller.delAll);
+router.post('/sell', controller.sell);
+module.exports = router;
